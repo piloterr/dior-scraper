@@ -14,7 +14,7 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Dior Product API](#dior-product-api) | `/v2/dior/product` | 2 | Read a Dior product page. |
+| [Dior Product API](#dior-product-api) | `/v2/dior/product` | 200 | Read a Dior product page. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Read a Dior product page.
 
-`GET | POST https://api.piloterr.com/v2/dior/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/dior/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -213,7 +213,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/dior/product` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/dior/product` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Dior API return?
 
