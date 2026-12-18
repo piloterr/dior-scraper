@@ -8,13 +8,13 @@
 
 The **Piloterr Dior Scraper API** lets you extract public data from Dior as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Dior Product API** — Read a Dior product page.
+- **Dior Product API** — Dior product API: read a Dior product page from its URL, with name, price, currency, availability, images and sizes.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Dior Product API](#dior-product-api) | `/v2/dior/product` | 200 | Read a Dior product page. |
+| [Dior Product API](#dior-product-api) | `/v2/dior/product` | 200 | Dior product API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## Dior Product API
 
-Read a Dior product page.
+Dior product API: read a Dior product page from its URL, with name, price, currency, availability, images and sizes. Locale follows the URL path.
 
 `GET | POST https://api.piloterr.com/v2/dior/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
